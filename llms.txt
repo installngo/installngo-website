@@ -1,4 +1,17 @@
-# Danglio by installngo
+# installngo
+
+> installngo makes small, focused apps from Pollachi, Tamil Nadu, India. Products: installngo Creator (an online shop for creators to sell digital files) and Danglio (a lucky charm and desk buddy for Windows and Mac).
+
+## installngo Creator
+- What: a shop at its own link where creators sell digital files (wallpapers, prints, e-books, notes, templates, presets, music, video).
+- Payments: buyers pay the creator directly, to the creator's UPI ID or the creator's own Razorpay account. installngo takes 0% of sales and never holds buyers' money.
+- Plans: Free (₹0, up to 10 products on sale) and Pro (₹299 a month plus GST: more products, sales reports, no "Powered by installngo").
+- Buyers: no account needed; up to 20 files per product (500 MB each), 5 downloads per file, Download all as ZIP, A4 receipt, Find my order for lost links.
+- Shop pictures can carry the shop's name as a watermark; each product can state a usage licence (personal, or personal and commercial).
+- Start: WhatsApp +91 90036 54267 or installngo.official@gmail.com; installngo sets up the shop with the creator.
+- Page: https://www.installngo.com/creator
+
+## Danglio
 
 > Danglio is a free desktop app for Windows and Mac that hangs a lucky charm from the top of the screen. You can pull it, flick it and tap it for a ritual. Its Desk buddy walks along the bottom of the screen to remind you about water, breaks, eye rest and your own reminders and meetings. Made by installngo in Pollachi, Tamil Nadu, India.
 
@@ -13,10 +26,12 @@
 - Desk buddy: add a reminder from any app with Ctrl+Alt+B (Cmd+Option+B on Mac); reminders can be once on a date, daily, Monday to Friday, chosen days, early, or repeating; it waits while a full-screen app is open.
 
 ## Links
-- [Danglio home](https://www.installngo.com/): features, download, pricing and FAQ
+- [installngo home](https://www.installngo.com/)
+- [installngo Creator](https://www.installngo.com/creator): sell digital files, plans and FAQ
+- [Danglio](https://www.installngo.com/danglio): features, download, pricing and FAQ
 - [Microsoft Store](https://apps.microsoft.com/detail/9P16SST2JVCB): Windows download
 - [Mac download](https://www.installngo.com/download/mac): Danglio.dmg
 - [Privacy policy](https://www.installngo.com/privacy)
 - [Terms](https://www.installngo.com/terms)
 - [Refunds](https://www.installngo.com/refunds)
-- [Contact](https://www.installngo.com/contact): installngo.official@gmail.com
+- [Contact](https://www.installngo.com/contact): installngo.official@gmail.com, WhatsApp +91 90036 54267

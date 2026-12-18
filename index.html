@@ -1,572 +1,166 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-IN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Danglio – Free lucky charm and desk buddy reminders for Windows &amp; Mac</title>
-  <meta name="description" content="Danglio is a free app for Windows and Mac that hangs a lucky charm from the top of your screen. Pull it, tap it for a ritual, turn your photo into a charm with Create with AI, and let Desk buddy remind you about water, breaks and meetings. No ads.">
-  <meta name="application-name" content="Danglio">
-  <meta name="author" content="installngo">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>installngo: simple software for creators and small businesses</title>
+  <meta name="description" content="installngo makes focused apps for creators and small businesses. installngo Creator: sell digital products from one link with 0% commission and payments straight to you. Danglio: a lucky charm and desk buddy for your screen.">
   <link rel="canonical" href="https://www.installngo.com/">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
-  <link rel="icon" href="/assets/danglio-icon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="alternate" type="text/plain" href="/llms.txt" title="Danglio for AI assistants">
-
-  <!-- Link preview for WhatsApp, Instagram, Facebook and others -->
+  <meta name="theme-color" content="#1e1b4b">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="installngo">
-  <meta property="og:locale" content="en_IN">
-  <meta property="og:title" content="Danglio — something is dangling… 👀">
-  <meta property="og:description" content="A lucky charm that hangs on your screen, and a desk buddy that walks in to remind you. Free for Windows and Mac.">
+  <meta property="og:title" content="installngo: simple software for creators and small businesses">
+  <meta property="og:description" content="Sell your digital files from one link with installngo Creator, and keep every rupee. Made in Tamil Nadu.">
   <meta property="og:url" content="https://www.installngo.com/">
-  <meta property="og:image" content="https://www.installngo.com/assets/share.jpg?v=2">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Danglio: a lucky charm hanging from the top of a computer screen">
+  <meta property="og:image" content="https://www.installngo.com/assets/installngo-share.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Danglio — something is dangling… 👀">
-  <meta name="twitter:description" content="A lucky charm that hangs on your screen, and a desk buddy that walks in to remind you. Free for Windows and Mac.">
-  <meta name="twitter:image" content="https://www.installngo.com/assets/share.jpg?v=2">
-
-  <!-- What search engines and AI assistants read about the app (kept in step with the page) -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": "https://www.installngo.com/#danglio", "name": "Danglio", "alternateName": "Danglio by installngo", "url": "https://www.installngo.com/", "image": "https://www.installngo.com/assets/share.jpg?v=2", "screenshot": ["https://www.installngo.com/assets/shot-gallery.webp", "https://www.installngo.com/assets/shot-desktop.webp"], "description": "Danglio is a free desktop app for Windows and Mac that hangs a lucky charm from the top of the screen. Pull it, flick it and tap it for a ritual, turn your own photo into a charm with Create with AI, and let Desk buddy walk in to remind you about water, breaks and meetings.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Desktop customisation and reminders", "operatingSystem": "Windows 10, Windows 11, macOS 13 or newer, Android (testing)", "inLanguage": ["en", "ta", "hi", "ms"], "isAccessibleForFree": true, "featureList": ["Lucky charms that hang from the top of the screen with real physics", "Tap rituals with sparkles and sound", "Desk buddy: a character that walks in to remind you about water, breaks, eye rest and your own reminders and meetings", "Add a reminder from any app with Ctrl+Alt+B", "Create with AI: turn your photo into your own charm with ChatGPT or Gemini", "Charm timer that changes the charm by itself (Pro)", "Steps aside for full-screen apps and can hide from screen sharing", "English, Tamil, Hindi and Malay"], "downloadUrl": "https://apps.microsoft.com/detail/9P16SST2JVCB", "installUrl": "https://apps.microsoft.com/detail/9P16SST2JVCB", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "publisher": {"@id": "https://www.installngo.com/#org"}}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://www.installngo.com/#org", "name": "installngo", "url": "https://www.installngo.com/", "logo": "https://www.installngo.com/assets/installngo-logo.png", "email": "installngo.official@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Pollachi", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}, "sameAs": ["https://www.instagram.com/installngo", "https://www.youtube.com/@installngo"]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://www.installngo.com/#website", "name": "Danglio by installngo", "url": "https://www.installngo.com/", "publisher": {"@id": "https://www.installngo.com/#org"}, "inLanguage": "en-IN"}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-    {"@type": "Question", "name": "What is Danglio?", "acceptedAnswer": {"@type": "Answer", "text": "Danglio is a free desktop app for Windows and Mac by installngo. It hangs a lucky charm from the top of your screen that you can pull and tap, and its Desk buddy walks in to remind you about water, breaks and meetings."}},
-    {"@type": "Question", "name": "Is Danglio free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free charms, free packs and Desk buddy reminders, with no ads. Danglio Pro is one payment, for life, for every premium charm and pack, Create with AI, the Charm timer and everything new."}},
-    {"@type": "Question", "name": "How do I add a Desk buddy reminder?", "acceptedAnswer": {"@type": "Answer", "text": "Press Ctrl+Alt+B (Cmd+Option+B on Mac) from any app, write what to remind you about, pick the time and the days, and press Enter. You can also open Danglio, Desk buddy, Your reminders."}},
-    {"@type": "Question", "name": "Will the buddy walk in during my meeting or presentation?", "acceptedAnswer": {"@type": "Answer", "text": "No. It waits while a full-screen app or slideshow is open. To keep the buddy and the charm out of screen sharing, turn on Hide from screenshots and screen sharing in Settings, or pause the buddy from the tray."}},
-    {"@type": "Question", "name": "How does Create with AI work?", "acceptedAnswer": {"@type": "Answer", "text": "Pick a style in Danglio and copy its prompt. Paste it into ChatGPT or Gemini with your photo, save the picture it makes, and upload it in Danglio. Danglio removes the background on your computer and hangs it as your own charm."}},
-    {"@type": "Question", "name": "Is my photo uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "Not by Danglio. The background is removed on your computer and your photo charm is kept only there. You choose what to share with ChatGPT or Gemini, under their terms."}},
-    {"@type": "Question", "name": "Which devices does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "Windows 10 and 11 from the Microsoft Store, and Mac (macOS 13 or newer) as a direct download. Android is in testing on Google Play, and anyone can join as a tester."}},
-    {"@type": "Question", "name": "Will it slow my computer down?", "acceptedAnswer": {"@type": "Answer", "text": "No. Danglio sleeps whenever the charm is still and uses almost no power or memory. Clicks pass straight through to whatever is underneath."}},
-    {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Install it, pick a charm and it hangs right away. Sign in with your email only if you buy, or want your purchases on all your devices."}},
-    {"@type": "Question", "name": "How do I get help?", "acceptedAnswer": {"@type": "Answer", "text": "Email installngo.official@gmail.com. A real person replies, usually within two working days."}}
-  ]}</script>
-
-  <link rel="preload" as="image" href="/assets/charm-peacock-hanging.webp" fetchpriority="high">
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans.woff2" crossorigin>
-  <style>
-    /* Font served from this site (SIL Open Font Licence). */
-    @font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/plus-jakarta-sans.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
-
-    :root {
-      --ink: #17131f;
-      --text: #3d3747;
-      --muted: #5e5869;
-      --line: #ebe7f0;
-      --soft: #f6f4f9;
-      --plum: #3a1152;
-      --plum-text: #dcd0e8;
-      --gold: #f2a91c;
-      --green: #1e8a52;
-      --radius: 24px;
-      --font: "Plus Jakarta Sans", "Segoe UI", -apple-system, "Nirmala UI", system-ui, sans-serif;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
-    body { margin: 0; background: #ffffff; color: var(--ink); font: 400 16px/1.6 var(--font); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
-    img { max-width: 100%; height: auto; display: block; }
-    [hidden] { display: none !important; }
-    a { color: var(--ink); }
-    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
-    h1, h2, h3 { margin: 0; font-weight: 800; letter-spacing: -0.03em; line-height: 1.08; }
-    h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
-    h3 { font-size: 1.4rem; letter-spacing: -0.02em; }
-    p { margin: 0; }
-    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
-    .eyebrow { margin: 0 0 12px; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--plum); }
-    .muted { color: var(--muted); }
-    section { padding-top: clamp(72px, 9vw, 112px); }
-
-    /* Buttons */
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 14px; border: 1.5px solid transparent; background: var(--plum); color: #ffffff; font: 700 1rem/1.1 var(--font); text-decoration: none; cursor: pointer; transition: transform 160ms ease, filter 160ms ease, border-color 160ms ease; }
-    .btn:hover { filter: brightness(1.12); transform: translateY(-1px); }
-    .btn svg { width: 20px; height: 20px; flex: none; }
-    .btn--line { background: #ffffff; color: var(--ink); border-color: #d9d4e2; }
-    .btn--line:hover { border-color: var(--ink); filter: none; }
-    .btn--small { min-height: 44px; padding: 0 18px; font-size: 0.95rem; white-space: nowrap; }
-    .kbd { display: inline-block; padding: 1px 8px; border-radius: 7px; background: #ffffff; border: 1px solid #d9d4e2; color: var(--ink); font-weight: 700; font-size: 0.82rem; line-height: 1.6; }
-    .tag { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; vertical-align: 0.25em; }
-    .tag--pro { background: var(--gold); color: #24170a; }
-    .tag--free { background: var(--green); color: #ffffff; }
-
-    /* Header */
-    .top { position: sticky; top: 0; z-index: 30; height: 68px; background: rgba(255, 255, 255, 0.86); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid transparent; transition: border-color 200ms ease; }
-    .top.is-scrolled { border-bottom-color: var(--line); }
-    .top .wrap { display: flex; align-items: center; gap: 24px; height: 100%; }
-    .mark img { height: 28px; width: auto; }
-    #menu { display: flex; gap: 30px; margin-left: auto; }
-    #menu a { color: #4a4456; text-decoration: none; font-weight: 500; font-size: 0.95rem; }
-    #menu a:hover { color: var(--ink); }
-    .menu-btn { display: none; place-items: center; width: 44px; height: 44px; margin-left: 4px; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
-    .menu-btn svg { width: 24px; height: 24px; }
-
-    /* Hero, with the charm you can pull (assets/pendulum.js) */
-    .hero { position: relative; padding-top: 0; }
-    .hero__grid { display: grid; grid-template-columns: 1.05fr 0.95fr; min-height: min(78vh, 720px); align-items: center; }
-    .hero__copy { position: relative; z-index: 26; padding: 56px 0 64px; }
-    .pill { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--soft); color: var(--ink); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-    .pill span { padding: 3px 10px; border-radius: 999px; background: var(--plum); color: #ffffff; font-size: 0.75rem; font-weight: 700; }
-    .pill svg { width: 16px; height: 16px; }
-    .hero h1 { margin-top: 22px; font-size: clamp(2.8rem, 6vw, 4.4rem); line-height: 1.02; letter-spacing: -0.035em; }
-    .hero__lead { margin-top: 22px; max-width: 520px; font-size: 1.17rem; color: var(--muted); }
-    .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-    .hero__meta { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 26px 0 0; padding: 0; list-style: none; font-size: 0.9rem; font-weight: 500; color: var(--muted); }
-    .hero__meta li { display: inline-flex; align-items: center; gap: 7px; }
-    .hero__meta li::before { content: ""; width: 14px; height: 14px; background: no-repeat center/14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e8a52' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E"); }
-    .hero__glow { position: absolute; inset: -68px 0 0; z-index: -1; pointer-events: none; background: radial-gradient(38rem 30rem at 74% 32%, #efe6f8 0%, transparent 65%), radial-gradient(26rem 20rem at 92% 80%, #fbf1df 0%, transparent 65%); }
-    .stage { position: absolute; top: -68px; left: 0; right: 0; height: 100vh; height: 100svh; z-index: 25; pointer-events: none; overflow: visible; }
-    .rope-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-    .glow { position: absolute; left: 0; top: 0; border-radius: 50%; background: radial-gradient(circle, rgba(255, 196, 92, 0.55) 0%, rgba(255, 196, 92, 0) 65%); opacity: 0; pointer-events: none; }
-    .charm { pointer-events: auto; position: absolute; left: 0; top: 0; width: var(--charm-size, 280px); transform-origin: 50% 0; filter: drop-shadow(0 16px 18px rgba(58, 17, 82, 0.22)); cursor: grab; touch-action: none; -webkit-user-drag: none; user-select: none; -webkit-tap-highlight-color: transparent; will-change: transform; }
-    .charm.dragging { cursor: grabbing; }
-    .spark { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: #ffc94d; box-shadow: 0 0 8px rgba(255, 185, 53, 0.9); pointer-events: none; }
-    .hint { position: absolute; left: 0; top: 0; margin: 0; white-space: nowrap; font-weight: 700; font-size: 0.9rem; color: var(--muted); pointer-events: none; transition: opacity 300ms ease-out; }
-
-    /* At a glance */
-    .glance { padding-top: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .glance ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin: 0; padding: 22px 0; list-style: none; font-size: 0.95rem; font-weight: 500; color: var(--muted); }
-
-    /* Features */
-    .bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 48px; }
-    .tile { position: relative; overflow: hidden; padding: 32px; border-radius: var(--radius); background: var(--soft); }
-    .tile p { margin-top: 10px; color: var(--muted); }
-    .tile--wide { grid-column: span 2; display: flex; flex-direction: column; justify-content: space-between; min-height: 380px; }
-    .tile--wide > div:first-child { max-width: 440px; }
-    .charm-row { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); align-items: end; gap: 10px; margin: 28px 0 0; padding: 0; list-style: none; }
-    .charm-row img { width: 100%; max-height: 110px; object-fit: contain; transition: transform 220ms ease; transform-origin: 50% 0; }
-    .charm-row li:hover img { transform: rotate(-6deg); }
-    .tile--buddy { display: flex; flex-direction: column; min-height: 380px; background: var(--plum); color: #ffffff; }
-    .tile--buddy p { color: var(--plum-text); }
-    .tile--buddy .tag { align-self: flex-start; }
-    .tile--buddy h3 { margin-top: 14px; }
-    .buddy-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 16px; }
-    .buddy-foot p { margin: 0 0 4px; font-size: 0.9rem; line-height: 2; }
-    .buddy-foot img { width: auto; height: 150px; margin-bottom: -32px; flex: none; }
-    .tile svg.icon { width: 40px; height: 40px; margin-bottom: 18px; color: var(--plum); }
-    .steps3 { display: flex; flex-direction: column; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; font-size: 0.92rem; font-weight: 600; }
-    .steps3 li { display: flex; align-items: center; gap: 10px; }
-    .steps3 b { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #ffffff; font-size: 0.8rem; }
-
-    /* Desk buddy */
-    .buddy-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 44px; }
-    .buddy-grid div { border-top: 2px solid var(--ink); padding-top: 18px; }
-    .buddy-grid h3 { font-size: 1.15rem; }
-    .buddy-grid p { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }
-    .buddy-lead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; }
-    .buddy-lead p { max-width: 520px; font-size: 1.08rem; color: var(--muted); }
-
-    /* How it works */
-    .how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 40px 0 0; padding: 0; list-style: none; }
-    .how li { border-top: 2px solid var(--ink); padding-top: 20px; }
-    .how span { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
-    .how h3 { margin-top: 10px; }
-    .how p { margin-top: 8px; color: var(--muted); }
-
-    /* Download */
-    .platforms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
-    .platform { display: flex; flex-direction: column; gap: 14px; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); }
-    .platform.is-mine { border-color: var(--plum); box-shadow: 0 0 0 1px var(--plum); }
-    .platform header { display: flex; align-items: center; gap: 12px; }
-    .platform header svg { width: 28px; height: 28px; }
-    .platform h3 { font-size: 1.25rem; }
-    .platform > p { color: var(--muted); font-size: 0.95rem; }
-    .platform .btn { margin-top: auto; }
-    .help summary { cursor: pointer; font-weight: 600; font-size: 0.92rem; }
-    .help ol { margin: 10px 0 0; padding-left: 20px; color: var(--muted); font-size: 0.9rem; }
-    .join { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; }
-    .join a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; border-radius: 12px; background: var(--soft); color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.92rem; }
-    .join a:hover { background: #eee9f4; }
-    .join b { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #ffffff; font-size: 0.8rem; }
-    .join small { display: block; margin: 4px 0 0 4px; color: var(--muted); font-size: 0.82rem; }
-
-    /* Pricing */
-    .plans { display: flex; flex-wrap: wrap; gap: 20px; }
-    .plans > div:first-child { flex: 1 1 340px; }
-    .plan { flex: 1 1 300px; padding: 32px; border: 1px solid var(--line); border-radius: var(--radius); }
-    .plan--pro { background: var(--ink); color: #ffffff; border-color: var(--ink); }
-    .plan ul { display: flex; flex-direction: column; gap: 12px; margin: 20px 0 0; padding: 0; list-style: none; color: var(--text); }
-    .plan--pro ul { color: #dcd6e6; }
-    .plan li { display: flex; gap: 10px; }
-    .plan li::before { content: ""; flex: none; width: 18px; height: 18px; margin-top: 3px; background: no-repeat center/16px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e8a52' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E"); }
-    .plan--pro li::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f2a91c' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E"); }
-
-    /* FAQ */
-    .faq-wrap { display: flex; flex-wrap: wrap; gap: 48px; }
-    .faq-wrap > h2 { flex: 1 1 300px; }
-    .faq { flex: 2 1 520px; min-width: 0; }
-    .faq details { border-bottom: 1px solid var(--line); padding: 20px 0; }
-    .faq summary { display: flex; justify-content: space-between; gap: 16px; cursor: pointer; list-style: none; font-weight: 700; font-size: 1.05rem; }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; flex: none; font-weight: 500; font-size: 1.4rem; line-height: 1; color: var(--muted); transition: transform 200ms ease; }
-    .faq details[open] summary::after { transform: rotate(45deg); }
-    .faq p { margin-top: 12px; color: var(--muted); }
-
-    /* Final call */
-    .final { padding-bottom: clamp(72px, 9vw, 112px); }
-    .final__box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; padding: clamp(40px, 6vw, 72px) clamp(28px, 5vw, 56px); border-radius: 32px; background: var(--plum); color: #ffffff; }
-    .final__box p { margin-top: 14px; color: var(--plum-text); font-size: 1.05rem; }
-    .final__box .btn { background: #ffffff; color: var(--ink); }
-    .final__box .btn--ghost { background: transparent; color: #ffffff; border-color: rgba(255, 255, 255, 0.45); }
-
-    /* Footer */
-    .foot { border-top: 1px solid var(--line); }
-    .foot .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding-top: 32px; padding-bottom: 40px; }
-    .foot__brand { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; color: var(--muted); font-size: 0.9rem; }
-    .foot__brand img { height: 22px; width: auto; }
-    .foot nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
-    .foot nav a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
-    .foot nav a:hover { color: var(--ink); }
-
-    @media (max-width: 960px) {
-      #menu { display: none; position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; gap: 0; padding: 8px 32px 20px; background: #ffffff; border-bottom: 1px solid var(--line); }
-      #menu.is-open { display: flex; }
-      #menu a { padding: 12px 0; font-size: 1.05rem; }
-      .menu-btn { display: grid; }
-      .top__get { margin-left: auto; }
-      .bento { grid-template-columns: minmax(0, 1fr); }
-      .tile--wide { grid-column: auto; }
-      .buddy-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .platforms { grid-template-columns: minmax(0, 1fr); }
-    }
-    @media (max-width: 820px) {
-      .hero__grid { grid-template-columns: 1fr; min-height: 0; }
-      /* The charm hangs in the top part of the screen; the words sit below it. */
-      .stage { height: min(56vh, 480px); height: min(56svh, 480px); }
-      .hero__copy { padding-block: calc(min(56vh, 480px) - 68px + 0.5rem) 3rem; padding-block: calc(min(56svh, 480px) - 68px + 0.5rem) 3rem; }
-      .hint { left: 50%; top: auto; bottom: 0.5rem; transform: translateX(-50%); font-size: 0.85rem; }
-      .charm-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-      .how { grid-template-columns: minmax(0, 1fr); }
-    }
-    @media (max-width: 560px) {
-      .wrap { padding: 0 20px; }
-      .tile { padding: 24px; }
-      .tile--wide, .tile--buddy { min-height: 0; }
-      .buddy-foot img { height: 130px; margin-bottom: -24px; }
-      .top__get { padding: 0 14px; font-size: 0.9rem; }
-      .buddy-grid { grid-template-columns: minmax(0, 1fr); }
-      .hero__cta .btn { flex: 1 1 100%; }
-      .glance ul { justify-content: flex-start; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .btn, .charm-row img, .faq summary::after { transition: none; }
-    }
-  </style>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="installngo for AI assistants">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/space-grotesk.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=5">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://www.installngo.com/#org", "name": "installngo", "url": "https://www.installngo.com/", "logo": "https://www.installngo.com/assets/installngo-logo.png", "email": "installngo.official@gmail.com", "telephone": "+91-9003654267", "address": {"@type": "PostalAddress", "addressLocality": "Pollachi", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}, "sameAs": ["https://www.instagram.com/installngo", "https://www.youtube.com/@installngo"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://www.installngo.com/#website", "name": "installngo", "url": "https://www.installngo.com/", "publisher": {"@id": "https://www.installngo.com/#org"}, "inLanguage": "en-IN"}</script>
+  <script>
+    // Links to sections of the old Danglio home page (installngo.com/#download) now open them on /danglio.
+    (function () {
+      var old = ["android", "buddy", "charms", "create", "download", "faq", "features", "mac", "mac-open", "pricing", "how"];
+      var h = location.hash.slice(1);
+      if (h && old.indexOf(h) >= 0) location.replace("/danglio#" + h);
+    })();
+  </script>
 </head>
 <body>
-  <header class="top" id="top">
+  <header class="site-head">
     <div class="wrap">
-      <a class="mark" href="/" aria-label="installngo home"><img src="/assets/installngo-logo.png" alt="installngo" width="127" height="30"></a>
-      <nav id="menu" aria-label="On this page">
-        <a href="#features">Features</a>
-        <a href="#buddy">Desk buddy</a>
-        <a href="#create">Create with AI</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
+      <a class="logo" href="/" aria-current="page"><img src="/assets/installngo-logo.png" alt="installngo" width="128" height="30"></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/creator">Creator</a>
+        <a href="/danglio">Danglio</a>
+        <a class="hide-sm" href="/contact">Contact</a>
+        <a class="btn" href="https://wa.me/919003654267?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20installngo" target="_blank" rel="noopener">WhatsApp<span class="hide-sm"> us</span></a>
       </nav>
-      <a class="btn btn--small top__get" href="#download">Download free</a>
-      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </header>
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__glow" aria-hidden="true"></div>
       <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <a class="pill" href="#buddy"><span>New</span>Desk buddy reminders<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <h1 id="hero-title">A lucky charm for your screen.</h1>
-          <p class="hero__lead">Danglio is a free app for Windows and Mac that hangs a little charm from the top of your screen. Pull it, tap it for a ritual, and let a desk buddy remind you about water and meetings. Go on, give this one a pull.</p>
-          <div class="hero__cta" id="hero-cta">
-            <a class="btn" data-os="windows" href="https://apps.microsoft.com/detail/9P16SST2JVCB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.3l7.4-1v7.2H3zm8.3-1.2L21 2.8v8.7h-9.7zM3 12.4h7.4v7.2L3 18.7zm8.3 0H21v8.8l-9.7-1.3z"/></svg>Get it free for Windows</a>
-            <a class="btn btn--line" data-os="mac" href="/download/mac"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3-.1 1.7-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.2-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM14 5.2c.7-.8 1.2-2 1-3.2-1 0-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.4z"/></svg>Download for Mac</a>
-            <a class="btn btn--line" data-os="android" href="#android" hidden>Join the Android test</a>
+        <div class="hero__text">
+          <span class="eyebrow">Built in India, for creators everywhere</span>
+          <h1 id="hero-title">Simple software that helps you <span>sell and grow.</span></h1>
+          <p class="lead">installngo makes focused apps that are ready the same day and fairly priced. Start with <strong>installngo Creator</strong>: your own storefront for digital products, with 0% commission and payments straight to you.</p>
+          <div class="hero__links">
+            <a class="btn btn--big" href="/creator">Explore installngo Creator</a>
+            <a class="btn btn--big btn--ghost" href="#products">See all products</a>
           </div>
-          <ul class="hero__meta" aria-label="At a glance">
-            <li>Free</li>
-            <li>No ads</li>
-            <li>No sign-up</li>
-            <li>Windows and Mac</li>
-          </ul>
         </div>
-      </div>
-      <div class="stage" id="stage" aria-label="A charm hanging from the top of the screen. Pull it and let go, or tap it.">
-        <canvas class="rope-canvas" id="ropeCanvas" aria-hidden="true"></canvas>
-        <div class="glow" id="glow" aria-hidden="true"></div>
-        <img class="charm" id="charm" decoding="async" src="/assets/charm-peacock-hanging.webp" alt="Peacock Feather charm" draggable="false" data-img-width="409" data-figure="574" data-figure-height="717">
-        <p class="hint" id="hint">Pull it and let go</p>
+        <div class="mock" aria-hidden="true">
+          <div class="mock__bar"></div>
+          <div class="mock__body">
+            <div class="mock__who"><span class="mock__logo">Y</span><div><b>Your shop</b><small>12 products · Since 2026</small></div><span class="mock__share">Share</span></div>
+            <div class="mock__grid">
+              <div class="mock__card"><div class="mock__pic mock__pic--a"></div><div class="mock__info"><b>Wallpaper pack</b><span>₹49</span><s>₹99</s></div></div>
+              <div class="mock__card"><div class="mock__pic mock__pic--b"></div><div class="mock__info"><b>Study notes</b><span>₹99</span></div></div>
+              <div class="mock__card"><div class="mock__pic mock__pic--c"></div><div class="mock__info"><b>Planner</b><span>₹149</span><em>40% off</em></div></div>
+            </div>
+            <div class="mock__alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>New order #1024 · ₹149 paid by UPI to you</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="glance" aria-label="Danglio at a glance">
+    <section class="section section--white" id="products" aria-labelledby="products-title">
       <div class="wrap">
-        <ul>
-          <li>Windows 10 and 11 · macOS 13 or newer</li>
-          <li lang="mul">English · தமிழ் · हिन्दी · Bahasa Melayu</li>
-          <li>Sleeps when still, light on your computer</li>
-          <li>Steps aside for full screen</li>
+        <div class="section-head">
+          <h2 class="section-title" id="products-title">Our products</h2>
+          <p>Each one does one job well, and each one is free to start.</p>
+        </div>
+        <ul class="products">
+          <li class="product">
+            <div class="product__art product__art--creator">
+              <div class="mock" aria-hidden="true">
+                <div class="mock__bar"></div>
+                <div class="mock__body">
+                  <div class="mock__grid">
+                    <div class="mock__card"><div class="mock__pic mock__pic--a"></div><div class="mock__info"><span>₹49</span></div></div>
+                    <div class="mock__card"><div class="mock__pic mock__pic--b"></div><div class="mock__info"><span>₹99</span></div></div>
+                    <div class="mock__card"><div class="mock__pic mock__pic--c"></div><div class="mock__info"><span>₹149</span></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="product__body">
+              <span class="product__tag">For creators</span>
+              <h3 class="product__name"><a href="/creator">installngo Creator</a></h3>
+              <p>Sell art, templates, e-books, notes, presets and music from one link. Payments go straight to you, with 0% commission on every plan.</p>
+              <span class="badge">Free to start</span>
+              <span class="product__more">See Creator →</span>
+            </div>
+          </li>
+          <li class="product">
+            <div class="product__art product__art--danglio"><img src="/assets/charm-peacock-hanging.webp" alt="" width="190" height="190" loading="lazy"></div>
+            <div class="product__body">
+              <span class="product__tag">For your desktop</span>
+              <h3 class="product__name"><a href="/danglio">Danglio</a></h3>
+              <p>A lucky charm that hangs from the top of your screen, and a desk buddy that reminds you about water, breaks and meetings.</p>
+              <span class="badge">Free on Windows and Mac</span>
+              <span class="product__more">See Danglio →</span>
+            </div>
+          </li>
         </ul>
       </div>
     </section>
 
-    <section id="features" aria-labelledby="features-title">
+    <section class="section" aria-labelledby="why-title">
       <div class="wrap">
-        <p class="eyebrow">Features</p>
-        <h2 id="features-title">Lively when you play,<br>quiet when you work.</h2>
-        <div class="bento">
-          <div class="tile tile--wide" id="charms">
-            <div>
-              <h3>Charms that feel real</h3>
-              <p>Real weight, swing and bounce. Tap one for its own little ritual with sparkles and sound. New charms arrive any day, sometimes as a surprise.</p>
-            </div>
-            <ul class="charm-row" aria-label="Some of the charms">
-              <li><img src="/assets/charms/little-murugan.webp" alt="Little Murugan charm" width="127" height="140" loading="lazy"></li>
-              <li><img src="/assets/charms/little-hanuman.webp" alt="Little Hanuman charm" width="139" height="135" loading="lazy"></li>
-              <li><img src="/assets/charms/vinayagar.webp" alt="Vinayagar charm" width="129" height="127" loading="lazy"></li>
-              <li><img src="/assets/charms/maneki-neko.webp" alt="Maneki Neko lucky cat charm" width="110" height="140" loading="lazy"></li>
-              <li><img src="/assets/charms/hamsa-amulet.webp" alt="Hamsa amulet charm" width="122" height="139" loading="lazy"></li>
-              <li><img src="/assets/charms/daruma.webp" alt="Daruma charm" width="112" height="140" loading="lazy"></li>
-              <li><img src="/assets/charms/fu-lucky-bag.webp" alt="Fu lucky bag charm" width="118" height="139" loading="lazy"></li>
-              <li><img src="/assets/charms/nazar-evil-eye.webp" alt="Nazar evil eye charm" width="94" height="139" loading="lazy"></li>
-            </ul>
+        <div class="section-head">
+          <h2 class="section-title" id="why-title">How we work</h2>
+          <p>Small tools, built and supported by people you can talk to.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            <h3>Ready the same day</h3>
+            <p>No long setup or training. We set it up with you, and you can start that day.</p>
           </div>
-
-          <div class="tile tile--buddy">
-            <span class="tag tag--free">Free · New</span>
-            <h3>Desk buddy</h3>
-            <p>Walks in to remind you about water, a stretch or your meeting, then walks out.</p>
-            <div class="buddy-foot">
-              <p>Add one from anywhere<br><span class="kbd">Ctrl</span> <span class="kbd">Alt</span> <span class="kbd">B</span></p>
-              <img src="/assets/kutty.webp" alt="" width="306" height="900" loading="lazy">
-            </div>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <h3>Fair, flat pricing</h3>
+            <p>Free plans to start, a flat monthly price when you grow, and no cut of your sales.</p>
           </div>
-
-          <div class="tile" id="create">
-            <h3>Create with AI</h3>
-            <p>Turn your photo into your own charm. Danglio gives you the prompt, you make the picture in your own ChatGPT or Gemini, and Danglio hangs it.</p>
-            <ol class="steps3">
-              <li><b>1</b>Pick a style</li>
-              <li><b>2</b>Make the picture</li>
-              <li><b>3</b>Upload, and it hangs</li>
-            </ol>
-          </div>
-
-          <div class="tile">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8"/><path d="M10 9l5 2.5-5 2.5z"/></svg>
-            <h3>Never in the way</h3>
-            <p>Clicks pass straight through. It steps aside for videos, games and slideshows, and can hide from screen sharing.</p>
-          </div>
-
-          <div class="tile">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5"/><path d="M9 2h6"/></svg>
-            <h3>Charm timer <span class="tag tag--pro">Pro</span></h3>
-            <p>Your charm changes by itself: your favourites, a pack or your photo charms, every hour or at times you choose.</p>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <h3>Real people to talk to</h3>
+            <p>Message us on WhatsApp or email and a real person answers. We read every message.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="buddy" aria-labelledby="buddy-title">
-      <div class="wrap">
-        <p class="eyebrow">Desk buddy <span class="tag tag--free">Free</span></p>
-        <div class="buddy-lead">
-          <h2 id="buddy-title">A little buddy that<br>walks in to remind you.</h2>
-          <p>At the time you set, your buddy walks along the bottom of your screen, asks, and walks out again.</p>
-        </div>
-        <div class="buddy-grid">
-          <div><h3>Healthy reminders</h3><p>Drink water, stretch, rest your eyes. Turn on the ones you want and choose how often.</p></div>
-          <div><h3>Your own reminders</h3><p>Once on a date, every day, Monday to Friday or the days you choose, 10 minutes early, or repeating until a time.</p></div>
-          <div><h3>Buttons that fit</h3><p>A task gets Done or In 15 min. A meeting gets Got it, or Remind me at 3:00 PM.</p></div>
-          <div><h3>Add from anywhere</h3><p>Press <span class="kbd">Ctrl</span> <span class="kbd">Alt</span> <span class="kbd">B</span> (<span class="kbd">Cmd</span> <span class="kbd">Option</span> <span class="kbd">B</span> on Mac), fill it in, press Enter.</p></div>
-        </div>
-        <p class="muted" style="margin-top: 28px; font-size: 0.9rem">Never in your meetings: it waits while a full-screen app is open. Missed one? It comes back once. Your reminders are kept on your computer. Danglio 0.1.8 or newer.</p>
-      </div>
-    </section>
-
-    <section aria-labelledby="how-title">
-      <div class="wrap">
-        <h2 id="how-title">Ready in a minute.</h2>
-        <ol class="how">
-          <li><span>01</span><h3>Install</h3><p>From the Microsoft Store on Windows, or a direct download on Mac.</p></li>
-          <li><span>02</span><h3>Pick a charm</h3><p>Open the gallery and choose one. It hangs right away.</p></li>
-          <li><span>03</span><h3>Pull, flick, tap</h3><p>Then turn on Desk buddy and add your first reminder.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="download" aria-labelledby="download-title">
-      <div class="wrap">
-        <p class="eyebrow">Download</p>
-        <h2 id="download-title">Get Danglio for your device.</h2>
-        <div class="platforms">
-          <article class="platform" data-os="windows">
-            <header><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078d4" d="M3 5.3l7.4-1v7.2H3zm8.3-1.2L21 2.8v8.7h-9.7zM3 12.4h7.4v7.2L3 18.7zm8.3 0H21v8.8l-9.7-1.3z"/></svg><h3>Windows</h3></header>
-            <p>Windows 10 and 11, from the Microsoft Store. Updates come by themselves.</p>
-            <a class="btn" href="https://apps.microsoft.com/detail/9P16SST2JVCB" target="_blank" rel="noopener">Get it from Microsoft</a>
-          </article>
-          <article class="platform" data-os="mac" id="mac">
-            <header><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#17131f" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3-.1 1.7-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.2-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM14 5.2c.7-.8 1.2-2 1-3.2-1 0-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.4z"/></svg><h3>Mac</h3></header>
-            <p>macOS 13 or newer, on Apple silicon and Intel Macs. A direct download.</p>
-            <details class="help" id="mac-open">
-              <summary>First time opening it?</summary>
-              <ol>
-                <li>Open <strong>Danglio.dmg</strong> and drag <strong>Danglio</strong> into <strong>Applications</strong>.</li>
-                <li>Open Danglio. If macOS says it can't check the app, click <strong>Done</strong>.</li>
-                <li>Go to <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong> next to Danglio.</li>
-                <li>Done. From now on it opens normally.</li>
-              </ol>
-            </details>
-            <a class="btn btn--line" href="/download/mac">Download for Mac</a>
-          </article>
-          <article class="platform" data-os="android" id="android">
-            <header><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3ddc84" d="M17.6 9.5l1.7-3a.4.4 0 0 0-.7-.4l-1.8 3.1a10.8 10.8 0 0 0-9.6 0L5.4 6.1a.4.4 0 1 0-.7.4l1.7 3A9.9 9.9 0 0 0 1.5 17h21a9.9 9.9 0 0 0-4.9-7.5zM7 14.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg><h3>Android</h3><span class="tag" style="background: var(--soft); color: var(--muted)">Testing</span></header>
-            <p>In testing on Google Play. Three steps, in this order, with the Google account on your phone:</p>
-            <ol class="join">
-              <li><a href="https://groups.google.com/g/danglio-testers" target="_blank" rel="noopener"><b>1</b>Join the tester group</a><small>Tap Join group, then come back here.</small></li>
-              <li><a href="https://play.google.com/apps/testing/com.installngo.danglio" target="_blank" rel="noopener"><b>2</b>Accept the test</a><small>Tap Become a tester.</small></li>
-              <li><a href="https://play.google.com/store/apps/details?id=com.installngo.danglio" target="_blank" rel="noopener"><b>3</b>Install from Google Play</a><small>It can take a few minutes to appear after step 2.</small></li>
-            </ol>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing" aria-labelledby="pricing-title">
-      <div class="wrap plans">
-        <div>
-          <p class="eyebrow">Pricing</p>
-          <h2 id="pricing-title">Free to start.<br>Pro for everything.</h2>
-          <p class="muted" style="margin-top: 16px; max-width: 380px">Pro is one payment, for life. The price is shown in the app; buying is open in India now (UPI, cards and netbanking). Other countries are coming soon.</p>
-        </div>
-        <div class="plan">
-          <h3>Free</h3>
-          <ul>
-            <li>Free charms and free packs</li>
-            <li>Real physics, rituals and sounds</li>
-            <li>Desk buddy reminders</li>
-            <li>No ads, no sign-up</li>
-          </ul>
-        </div>
-        <div class="plan plan--pro">
-          <h3>Danglio Pro <span class="tag tag--pro">For life</span></h3>
-          <ul>
-            <li>Every premium charm and pack</li>
-            <li>Create with AI: your photo as a charm</li>
-            <li>Charm timer</li>
-            <li>Everything new we add</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq" aria-labelledby="faq-title">
-      <div class="wrap faq-wrap">
-        <h2 id="faq-title">Questions,<br>answered.</h2>
-        <div class="faq">
-          <details open><summary>What is Danglio?</summary><p>Danglio is a free desktop app for Windows and Mac by installngo. It hangs a lucky charm from the top of your screen that you can pull and tap, and its Desk buddy walks in to remind you about water, breaks and meetings.</p></details>
-          <details><summary>Is Danglio free?</summary><p>Yes. Free charms, free packs and Desk buddy reminders, with no ads. <a href="#pricing">Danglio Pro</a> is one payment, for life, for every premium charm and pack, Create with AI, the Charm timer and everything new.</p></details>
-          <details><summary>How do I add a Desk buddy reminder?</summary><p>Press <span class="kbd">Ctrl</span> <span class="kbd">Alt</span> <span class="kbd">B</span> (<span class="kbd">Cmd</span> <span class="kbd">Option</span> <span class="kbd">B</span> on Mac) from any app, write what to remind you about, pick the time and the days, and press Enter. You can also open Danglio → Desk buddy → Your reminders.</p></details>
-          <details><summary>Will the buddy walk in during my meeting or presentation?</summary><p>No. It waits while a full-screen app or slideshow is open. To keep the buddy and the charm out of screen sharing, turn on Hide from screenshots and screen sharing in Settings, or pause the buddy from the tray.</p></details>
-          <details><summary>How does Create with AI work?</summary><p>Pick a style in Danglio and copy its prompt. Paste it into ChatGPT or Gemini with your photo, save the picture it makes, and upload it in Danglio. Danglio removes the background on your computer and hangs it as your own charm.</p></details>
-          <details><summary>Is my photo uploaded anywhere?</summary><p>Not by Danglio. The background is removed on your computer and your photo charm is kept only there. You choose what to share with ChatGPT or Gemini, under their terms.</p></details>
-          <details><summary>Which devices does it run on?</summary><p>Windows 10 and 11 from the Microsoft Store, and Mac (macOS 13 or newer) as a direct download. Android is in testing on Google Play, and anyone can <a href="#android">join as a tester</a>.</p></details>
-          <details><summary>Will it slow my computer down?</summary><p>No. Danglio sleeps whenever the charm is still and uses almost no power or memory. Clicks pass straight through to whatever is underneath.</p></details>
-          <details><summary>Do I need an account?</summary><p>No. Install it, pick a charm and it hangs right away. Sign in with your email only if you buy, or want your purchases on all your devices.</p></details>
-          <details><summary>How do I get help?</summary><p>Email <a href="mailto:installngo.official@gmail.com">installngo.official@gmail.com</a>. A real person replies, usually within two working days.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="final" aria-labelledby="final-title">
-      <div class="wrap">
-        <div class="final__box">
-          <div>
-            <h2 id="final-title">Hang your first charm today.</h2>
-            <p>Free on Windows and Mac. Android is in testing.</p>
-          </div>
-          <div class="hero__cta" style="margin-top: 0">
-            <a class="btn" href="https://apps.microsoft.com/detail/9P16SST2JVCB" target="_blank" rel="noopener">Get it for Windows</a>
-            <a class="btn btn--ghost" href="/download/mac">Download for Mac</a>
-          </div>
+    <section class="wrap" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 id="cta-title">Have files to sell? Let's open your shop.</h2>
+        <p>Send us a message and we'll set up your installngo Creator storefront with you: how you get paid, your first product and a link ready for your bio.</p>
+        <div class="hero__links">
+          <a class="btn btn--big btn--light" href="https://wa.me/919003654267?text=Hi%2C%20I%27d%20like%20to%20open%20an%20installngo%20Creator%20shop" target="_blank" rel="noopener">WhatsApp +91 90036 54267</a>
+          <a class="btn btn--big btn--outline-light" href="mailto:installngo.official@gmail.com">installngo.official@gmail.com</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <div class="foot__brand"><img src="/assets/installngo-logo.png" alt="installngo" width="127" height="30" loading="lazy"><span>© 2026 installngo · Pollachi, Tamil Nadu, India</span></div>
-      <nav aria-label="Footer">
-        <a href="/contact">Contact</a>
-        <a href="/terms">Terms</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/refunds">Refunds</a>
-        <a href="/delivery">Delivery</a>
-      </nav>
+  <footer class="foot-rich">
+    <div class="wrap foot-rich__top">
+      <div class="foot-rich__brand"><img src="/assets/installngo-logo.png" alt="installngo" width="128" height="30"><p>Simple software for creators and small businesses. Built in Pollachi, India, for creators everywhere.</p></div>
+      <div><h4>Products</h4><ul><li><a href="/creator">installngo Creator</a></li><li><a href="/danglio">Danglio</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="/">About installngo</a></li><li><a href="/contact">Contact</a></li><li><a href="https://www.instagram.com/installngo" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@installngo" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="/terms">Terms</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/refunds">Refunds</a></li><li><a href="/delivery">Delivery</a></li></ul></div>
     </div>
+    <div class="wrap"><div class="foot-rich__bottom"><span>© 2026 installngo · Pollachi, Tamil Nadu, India</span><span>Prices in INR · English</span></div></div>
   </footer>
-
-  <script>
-    // The visitor's own system: its download card is marked, and on Android
-    // the hero offers the Android test first.
-    (function () {
-      var ua = navigator.userAgent || "";
-      var touchMac = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1; // iPad
-      var os = /Android/i.test(ua) ? "android"
-        : (/iPhone|iPad|iPod/.test(ua) || touchMac) ? "ios"
-        : /Mac OS X|Macintosh/.test(ua) ? "mac"
-        : /Windows/.test(ua) ? "windows" : null;
-      var card = os && document.querySelector('.platform[data-os="' + os + '"]');
-      if (card) card.classList.add("is-mine");
-      var cta = document.getElementById("hero-cta");
-      var first = os && cta.querySelector('[data-os="' + os + '"]');
-      if (!first) return;
-      first.hidden = false;
-      cta.querySelectorAll(".btn").forEach(function (b) { b.classList.add("btn--line"); });
-      first.classList.remove("btn--line");
-      cta.insertBefore(first, cta.firstChild);
-    })();
-
-    // Links within the page: glide to the section; a link to the Mac steps opens them.
-    (function () {
-      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      document.addEventListener("click", function (ev) {
-        var a = ev.target.closest('a[href^="#"]');
-        if (!a || a.getAttribute("href").length < 2) return;
-        var target = document.getElementById(a.getAttribute("href").slice(1));
-        if (!target) return;
-        ev.preventDefault();
-        var fold = target.matches("details") ? target : target.querySelector("details.help");
-        if (fold && a.getAttribute("href") === "#mac") fold.open = true;
-        target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
-        history.replaceState(null, "", a.getAttribute("href"));
-      });
-    })();
-
-    // The menu button on phones and tablets.
-    (function () {
-      var btn = document.querySelector(".menu-btn");
-      var menu = document.getElementById("menu");
-      var set = function (open) { menu.classList.toggle("is-open", open); btn.setAttribute("aria-expanded", open ? "true" : "false"); };
-      btn.addEventListener("click", function () { set(!menu.classList.contains("is-open")); });
-      menu.addEventListener("click", function () { set(false); });
-      document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") set(false); });
-    })();
-
-    // A thin line under the header once the page scrolls.
-    (function () {
-      var top = document.getElementById("top");
-      var onScroll = function () { top.classList.toggle("is-scrolled", window.scrollY > 8); };
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-    })();
-  </script>
-  <script src="/assets/pendulum.js?v=15" defer></script>
 </body>
 </html>

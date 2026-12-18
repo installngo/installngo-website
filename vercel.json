@@ -2,13 +2,8 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/danglio",
-      "destination": "/",
-      "permanent": false
-    },
-    {
       "source": "/dangle",
-      "destination": "/",
+      "destination": "/danglio",
       "permanent": true
     },
     {
