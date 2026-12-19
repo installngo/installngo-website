@@ -1,0 +1,92 @@
+/* installngo.com: the top bar, product bar and footer shared by every page, product pages included.
+   Self-contained (its own font and names, prefixed ig-) so it looks the same on pages with their own styles. */
+
+@font-face { font-family: "Inter"; src: url("/assets/fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+.ig-head, .ig-sub, .ig-foot { --ig-ink: #0b1424; --ig-muted: #4b5565; --ig-line: #e6e9f0; --ig-indigo: #0960ff; --ig-indigo-deep: #0747c2; --ig-font: "Inter", "Segoe UI", -apple-system, system-ui, sans-serif; font-family: var(--ig-font); -webkit-font-smoothing: antialiased; }
+.ig-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; }
+
+/* Top bar: the installngo brand and its products, the same everywhere */
+.ig-head { position: sticky; top: 0; z-index: 40; background: rgba(255, 255, 255, 0.94); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--ig-line); }
+.ig-head .ig-wrap { display: flex; align-items: center; gap: 36px; height: 64px; }
+.ig-logo { display: inline-flex; align-items: center; flex: none; }
+.ig-logo img { display: block; height: 26px; width: auto; }
+.ig-nav { display: flex; align-items: center; gap: 4px; flex: 1; }
+.ig-nav > a, .ig-dd__btn { display: inline-flex; align-items: center; gap: 4px; height: 38px; padding: 0 12px; border: 0; border-radius: 9px; background: none; color: #2b3445; font: 500 0.92rem var(--ig-font); text-decoration: none; cursor: pointer; }
+.ig-nav > a:hover, .ig-dd__btn:hover, .ig-dd.is-open .ig-dd__btn { background: #f2f3f8; color: var(--ig-ink); }
+.ig-nav > a[aria-current="page"] { color: var(--ig-indigo); }
+.ig-caret { width: 14px; height: 14px; color: #8a8fa3; }
+.ig-dd { position: relative; }
+.ig-dd__panel { display: none; position: absolute; top: calc(100% + 8px); left: 0; z-index: 50; width: 340px; padding: 8px; border: 1px solid var(--ig-line); border-radius: 14px; background: #fff; box-shadow: 0 24px 48px -18px rgba(15, 18, 34, 0.28); }
+.ig-dd__panel::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
+.ig-dd:hover .ig-dd__panel, .ig-dd:focus-within .ig-dd__panel, .ig-dd.is-open .ig-dd__panel { display: grid; }
+.ig-dd__panel--small { width: 220px; }
+.ig-dd__panel a { display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: 10px; color: var(--ig-ink); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+.ig-dd__panel a:hover { background: #f5f6fa; }
+.ig-pi span { display: grid; gap: 1px; min-width: 0; }
+.ig-pi b { font-size: 0.9rem; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+.ig-pi em { font-style: normal; font-size: 0.66rem; font-weight: 700; padding: 1px 7px; border-radius: 999px; background: #fff4e0; color: #9a5b00; }
+.ig-pi small { color: var(--ig-muted); font-size: 0.8rem; font-weight: 500; }
+.ig-pi__ic { flex: none; width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; color: #fff; }
+.ig-pi__ic svg { width: 19px; height: 19px; }
+.ig-pi__ic--creator { background: linear-gradient(135deg, #3b82ff, #0747c2); }
+.ig-pi__ic--academy { background: linear-gradient(135deg, #34d399, #0f766e); }
+.ig-pi__ic--danglio { background: linear-gradient(135deg, #fb7185, #7c2d92); }
+.ig-nav__end { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.ig-login { display: inline-flex; align-items: center; height: 38px; padding: 0 16px; border: 1px solid #d6d8e4; border-radius: 10px; color: var(--ig-ink); font-weight: 600; font-size: 0.88rem; text-decoration: none; }
+.ig-login:hover { border-color: var(--ig-ink); color: var(--ig-ink); }
+.ig-cta { display: inline-flex; align-items: center; height: 38px; padding: 0 16px; border-radius: 10px; background: var(--ig-indigo); color: #fff !important; font-weight: 700; font-size: 0.88rem; text-decoration: none; white-space: nowrap; }
+.ig-cta:hover { background: var(--ig-indigo-deep); color: #fff !important; }
+.ig-menu-btn { display: none; place-items: center; width: 40px; height: 40px; margin-left: auto; border: 0; border-radius: 10px; background: transparent; color: var(--ig-ink); cursor: pointer; }
+.ig-menu-btn svg { width: 22px; height: 22px; }
+
+/* Product bar: under the top bar on a product's own page (its sections and main action) */
+.ig-sub { position: sticky; top: 64px; z-index: 39; background: #fff; border-bottom: 1px solid var(--ig-line); }
+.ig-sub .ig-wrap { display: flex; align-items: center; gap: 22px; height: 50px; }
+.ig-sub__name { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 0.98rem; color: var(--ig-ink); text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
+.ig-sub__name i { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; color: #fff; font-style: normal; font-size: 0.7rem; font-weight: 800; }
+.ig-sub__links { display: flex; gap: 20px; margin-left: 12px; overflow-x: auto; scrollbar-width: none; }
+.ig-sub__links::-webkit-scrollbar { display: none; }
+.ig-sub__links a { color: var(--ig-muted); text-decoration: none; font-size: 0.86rem; font-weight: 500; white-space: nowrap; }
+.ig-sub__links a:hover { color: var(--ig-ink); }
+.ig-sub__cta { margin-left: auto; display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 9px; background: var(--ig-ink); color: #fff !important; font-weight: 700; font-size: 0.84rem; text-decoration: none; white-space: nowrap; }
+.ig-sub__cta:hover { background: #000; color: #fff !important; }
+
+/* Footer */
+.ig-foot { background: #fafbfd; border-top: 1px solid var(--ig-line); color: var(--ig-muted); font-size: 0.88rem; }
+.ig-foot a { color: var(--ig-muted); text-decoration: none; }
+.ig-foot a:hover { color: var(--ig-ink); }
+.ig-foot__top { display: grid; grid-template-columns: 1.6fr repeat(3, minmax(0, 1fr)); gap: 32px; padding-top: 44px; padding-bottom: 32px; }
+.ig-foot__brand img { height: 24px; width: auto; }
+.ig-foot__brand p { margin: 12px 0 0; max-width: 34ch; line-height: 1.55; }
+.ig-foot h2 { margin: 0 0 12px; color: var(--ig-ink); font-size: 0.86rem; font-weight: 700; letter-spacing: 0; text-transform: none; line-height: 1.3; }
+.ig-foot ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.ig-foot__soon { color: #9a9fb2; }
+.ig-foot__bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0 20px; border-top: 1px solid var(--ig-line); font-size: 0.8rem; }
+.ig-social { display: flex; gap: 14px; }
+.ig-social svg { width: 20px; height: 20px; display: block; }
+
+.ig-skip { position: absolute; left: 16px; top: -60px; z-index: 60; padding: 10px 14px; border-radius: 10px; background: #0960ff; color: #fff; font: 700 0.9rem "Inter", sans-serif; text-decoration: none; }
+.ig-skip:focus { top: 10px; }
+
+@media (max-width: 1000px) {
+  .ig-menu-btn { display: grid; }
+  .ig-nav { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; max-height: calc(100vh - 64px); overflow-y: auto; padding: 8px 20px 18px; background: #fff; border-bottom: 1px solid var(--ig-line); box-shadow: 0 16px 30px -18px rgba(15, 18, 34, 0.25); }
+  .ig-nav.is-open { display: flex; }
+  .ig-nav > a, .ig-dd__btn { height: auto; padding: 12px 0; border-radius: 0; font-size: 1rem; width: 100%; justify-content: flex-start; border-bottom: 1px solid var(--ig-line); }
+  .ig-nav > a:hover, .ig-dd__btn:hover { background: none; }
+  .ig-dd__btn { pointer-events: none; color: var(--ig-muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 0; padding-bottom: 4px; }
+  .ig-caret { display: none; }
+  .ig-dd__panel, .ig-dd:hover .ig-dd__panel { display: grid; position: static; width: auto; padding: 0 0 8px; border: 0; box-shadow: none; border-bottom: 1px solid var(--ig-line); border-radius: 0; }
+  .ig-dd__panel a { padding: 9px 0; }
+  .ig-nav__end { margin: 14px 0 0; display: grid; grid-template-columns: 1fr 1fr; }
+  .ig-nav__end a { justify-content: center; height: 44px; }
+  .ig-foot__top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ig-foot__brand { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .ig-wrap { padding-left: 20px; padding-right: 20px; }
+  .ig-sub__links { display: none; }
+}
+/* On a product page the product bar carries the main button, so the top bar shows only Log in. */
+.ig-head:has(+ .ig-sub) .ig-cta { display: none; }

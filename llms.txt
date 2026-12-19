@@ -10,6 +10,8 @@
 - Shop pictures can carry the shop's name as a watermark; each product can state a usage licence (personal, or personal and commercial).
 - Start: WhatsApp +91 90036 54267 or installngo.official@gmail.com; installngo sets up the shop with the creator.
 - Page: https://www.installngo.com/creator
+- Live demo of the seller admin (one click, no sign-up, resets every night): https://demo.installngo.com/demo/creator
+- Sample shop as buyers see it (no payment taken): https://demo.installngo.com/s/sample-studio
 
 ## Danglio
 

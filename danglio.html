@@ -49,10 +49,11 @@
   ]}</script>
 
   <link rel="preload" as="image" href="/assets/charm-peacock-hanging.webp" fetchpriority="high">
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/chrome.css?v=9">
   <style>
     /* Font served from this site (SIL Open Font Licence). */
-    @font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/plus-jakarta-sans.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("/assets/fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 
     :root {
       --ink: #17131f;
@@ -65,10 +66,10 @@
       --gold: #f2a91c;
       --green: #1e8a52;
       --radius: 24px;
-      --font: "Plus Jakarta Sans", "Segoe UI", -apple-system, "Nirmala UI", system-ui, sans-serif;
+      --font: "Inter", "Segoe UI", -apple-system, "Nirmala UI", system-ui, sans-serif;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+    html { scroll-padding-top: 134px; -webkit-text-size-adjust: 100%; }
     body { margin: 0; background: #ffffff; color: var(--ink); font: 400 16px/1.6 var(--font); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
     img { max-width: 100%; height: auto; display: block; }
     [hidden] { display: none !important; }
@@ -84,8 +85,8 @@
     section { padding-top: clamp(72px, 9vw, 112px); }
 
     /* Buttons */
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 14px; border: 1.5px solid transparent; background: var(--plum); color: #ffffff; font: 700 1rem/1.1 var(--font); text-decoration: none; cursor: pointer; transition: transform 160ms ease, filter 160ms ease, border-color 160ms ease; }
-    .btn:hover { filter: brightness(1.12); transform: translateY(-1px); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 14px; border: 1.5px solid transparent; background: var(--plum); color: #ffffff; font: 700 1rem/1.1 var(--font); text-decoration: none; cursor: pointer;  }
+    .btn:hover { filter: brightness(1.12); }
     .btn svg { width: 20px; height: 20px; flex: none; }
     .btn--line { background: #ffffff; color: var(--ink); border-color: #d9d4e2; }
     .btn--line:hover { border-color: var(--ink); filter: none; }
@@ -96,20 +97,11 @@
     .tag--free { background: var(--green); color: #ffffff; }
 
     /* Header */
-    .top { position: sticky; top: 0; z-index: 30; height: 68px; background: rgba(255, 255, 255, 0.86); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid transparent; transition: border-color 200ms ease; }
-    .top.is-scrolled { border-bottom-color: var(--line); }
-    .top .wrap { display: flex; align-items: center; gap: 24px; height: 100%; }
-    .mark img { height: 28px; width: auto; }
-    #menu { display: flex; gap: 30px; margin-left: auto; }
-    #menu a { color: #4a4456; text-decoration: none; font-weight: 500; font-size: 0.95rem; }
-    #menu a:hover { color: var(--ink); }
-    .menu-btn { display: none; place-items: center; width: 44px; height: 44px; margin-left: 4px; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
-    .menu-btn svg { width: 24px; height: 24px; }
 
-    /* Hero, with the charm you can pull (assets/pendulum.js) */
+    /* Hero: words on the left, the charm on the right */
     .hero { position: relative; padding-top: 0; }
-    .hero__grid { display: grid; grid-template-columns: 1.05fr 0.95fr; min-height: min(78vh, 720px); align-items: center; }
-    .hero__copy { position: relative; z-index: 26; padding: 56px 0 64px; }
+    .hero__grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: start; }
+    .hero__copy { position: relative; padding: 48px 0 56px; }
     .pill { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--soft); color: var(--ink); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
     .pill span { padding: 3px 10px; border-radius: 999px; background: var(--plum); color: #ffffff; font-size: 0.75rem; font-weight: 700; }
     .pill svg { width: 16px; height: 16px; }
@@ -119,14 +111,10 @@
     .hero__meta { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 26px 0 0; padding: 0; list-style: none; font-size: 0.9rem; font-weight: 500; color: var(--muted); }
     .hero__meta li { display: inline-flex; align-items: center; gap: 7px; }
     .hero__meta li::before { content: ""; width: 14px; height: 14px; background: no-repeat center/14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e8a52' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E"); }
-    .hero__glow { position: absolute; inset: -68px 0 0; z-index: -1; pointer-events: none; background: radial-gradient(38rem 30rem at 74% 32%, #efe6f8 0%, transparent 65%), radial-gradient(26rem 20rem at 92% 80%, #fbf1df 0%, transparent 65%); }
-    .stage { position: absolute; top: -68px; left: 0; right: 0; height: 100vh; height: 100svh; z-index: 25; pointer-events: none; overflow: visible; }
-    .rope-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-    .glow { position: absolute; left: 0; top: 0; border-radius: 50%; background: radial-gradient(circle, rgba(255, 196, 92, 0.55) 0%, rgba(255, 196, 92, 0) 65%); opacity: 0; pointer-events: none; }
-    .charm { pointer-events: auto; position: absolute; left: 0; top: 0; width: var(--charm-size, 280px); transform-origin: 50% 0; filter: drop-shadow(0 16px 18px rgba(58, 17, 82, 0.22)); cursor: grab; touch-action: none; -webkit-user-drag: none; user-select: none; -webkit-tap-highlight-color: transparent; will-change: transform; }
-    .charm.dragging { cursor: grabbing; }
+    .hero__glow { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(38rem 30rem at 74% 32%, #efe6f8 0%, transparent 65%), radial-gradient(26rem 20rem at 92% 80%, #fbf1df 0%, transparent 65%); }
+    .hero__art { display: grid; justify-items: center; }
+    .hero__art img { width: min(300px, 80%); height: auto; filter: drop-shadow(0 16px 18px rgba(58, 17, 82, 0.22)); }
     .spark { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: #ffc94d; box-shadow: 0 0 8px rgba(255, 185, 53, 0.9); pointer-events: none; }
-    .hint { position: absolute; left: 0; top: 0; margin: 0; white-space: nowrap; font-weight: 700; font-size: 0.9rem; color: var(--muted); pointer-events: none; transition: opacity 300ms ease-out; }
 
     /* At a glance */
     .glance { padding-top: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -140,7 +128,7 @@
     .tile--wide > div:first-child { max-width: 440px; }
     .charm-row { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); align-items: end; gap: 10px; margin: 28px 0 0; padding: 0; list-style: none; }
     .charm-row img { width: 100%; max-height: 110px; object-fit: contain; transition: transform 220ms ease; transform-origin: 50% 0; }
-    .charm-row li:hover img { transform: rotate(-6deg); }
+    
     .tile--buddy { display: flex; flex-direction: column; min-height: 380px; background: var(--plum); color: #ffffff; }
     .tile--buddy p { color: var(--plum-text); }
     .tile--buddy .tag { align-self: flex-start; }
@@ -215,20 +203,8 @@
     .final__box .btn--ghost { background: transparent; color: #ffffff; border-color: rgba(255, 255, 255, 0.45); }
 
     /* Footer */
-    .foot { border-top: 1px solid var(--line); }
-    .foot .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding-top: 32px; padding-bottom: 40px; }
-    .foot__brand { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; color: var(--muted); font-size: 0.9rem; }
-    .foot__brand img { height: 22px; width: auto; }
-    .foot nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
-    .foot nav a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
-    .foot nav a:hover { color: var(--ink); }
 
     @media (max-width: 960px) {
-      #menu { display: none; position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; gap: 0; padding: 8px 32px 20px; background: #ffffff; border-bottom: 1px solid var(--line); }
-      #menu.is-open { display: flex; }
-      #menu a { padding: 12px 0; font-size: 1.05rem; }
-      .menu-btn { display: grid; }
-      .top__get { margin-left: auto; }
       .bento { grid-template-columns: minmax(0, 1fr); }
       .tile--wide { grid-column: auto; }
       .buddy-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -236,10 +212,9 @@
     }
     @media (max-width: 820px) {
       .hero__grid { grid-template-columns: 1fr; min-height: 0; }
-      /* The charm hangs in the top part of the screen; the words sit below it. */
-      .stage { height: min(56vh, 480px); height: min(56svh, 480px); }
-      .hero__copy { padding-block: calc(min(56vh, 480px) - 68px + 0.5rem) 3rem; padding-block: calc(min(56svh, 480px) - 68px + 0.5rem) 3rem; }
-      .hint { left: 50%; top: auto; bottom: 0.5rem; transform: translateX(-50%); font-size: 0.85rem; }
+      .hero__art { order: -1; }
+      .hero__art img { width: 180px; }
+      .hero__copy { padding: 8px 0 40px; }
       .charm-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
       .how { grid-template-columns: minmax(0, 1fr); }
     }
@@ -248,7 +223,6 @@
       .tile { padding: 24px; }
       .tile--wide, .tile--buddy { min-height: 0; }
       .buddy-foot img { height: 130px; margin-bottom: -24px; }
-      .top__get { padding: 0 14px; font-size: 0.9rem; }
       .buddy-grid { grid-template-columns: minmax(0, 1fr); }
       .hero__cta .btn { flex: 1 1 100%; }
       .glance ul { justify-content: flex-start; }
@@ -259,29 +233,51 @@
   </style>
 </head>
 <body>
-  <header class="top" id="top">
-    <div class="wrap">
-      <a class="mark" href="/" aria-label="installngo home"><img src="/assets/installngo-logo.png" alt="installngo" width="127" height="30"></a>
-      <nav id="menu" aria-label="On this page">
-        <a href="#features">Features</a>
-        <a href="#buddy">Desk buddy</a>
-        <a href="#create">Create with AI</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
+  <a class="ig-skip" href="#main">Skip to content</a>
+  <header class="ig-head">
+    <div class="ig-wrap">
+      <a class="ig-logo" href="/"><img src="/assets/installngo-logo.png" alt="installngo home" width="128" height="30"></a>
+      <nav class="ig-nav" id="ig-nav" aria-label="Main">
+        <div class="ig-dd">
+          <button class="ig-dd__btn" type="button" aria-expanded="false">Products<svg class="ig-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="ig-dd__panel">
+            <a class="ig-pi" href="/creator"><i class="ig-pi__ic ig-pi__ic--creator"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9h18M9 20v-5h6v5"/></svg></i><span><b>installngo Creator</b><small>Sell digital products from one link</small></span></a>
+            <a class="ig-pi" href="/danglio" aria-current="page"><i class="ig-pi__ic ig-pi__ic--danglio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></i><span><b>Danglio</b><small>A lucky charm and reminders for your desktop</small></span></a>
+            <a class="ig-pi" href="/contact#academy"><i class="ig-pi__ic ig-pi__ic--academy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5zM6 11v5c3 2.5 9 2.5 12 0v-5"/></svg></i><span><b>installngo Academy <em>Coming soon</em></b><small>Courses, students and fees in one place</small></span></a>
+          </div>
+        </div>
+        <div class="ig-dd">
+          <button class="ig-dd__btn" type="button" aria-expanded="false">Company<svg class="ig-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="ig-dd__panel ig-dd__panel--small">
+            <a href="/about">About us</a>
+            <a href="/security">Security and privacy</a>
+            <a href="/contact">Contact</a>
+          </div>
+        </div>
+        <span class="ig-nav__end">
+          <a class="ig-login" href="https://admin.installngo.com">Log in</a>
+          <a class="ig-cta" href="/#products">Get started</a>
+        </span>
       </nav>
-      <a class="btn btn--small top__get" href="#download">Download free</a>
-      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <button class="ig-menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="ig-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </header>
+  <nav class="ig-sub" aria-label="Danglio">
+    <div class="ig-wrap">
+      <a class="ig-sub__name" href="/danglio"><i style="background:#3a1152" aria-hidden="true">D</i><span>Danglio</span></a>
+      <div class="ig-sub__links"><a href="#features">Features</a><a href="#buddy">Desk buddy</a><a href="#create">Create with AI</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+      <a class="ig-sub__cta" href="#download">Download free</a>
+    </div>
+  </nav>
 
-  <main>
+  <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="wrap hero__grid">
         <div class="hero__copy">
           <a class="pill" href="#buddy"><span>New</span>Desk buddy reminders<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <h1 id="hero-title">A lucky charm for your screen.</h1>
-          <p class="hero__lead">Danglio is a free app for Windows and Mac that hangs a little charm from the top of your screen. Pull it, tap it for a ritual, and let a desk buddy remind you about water and meetings. Go on, give this one a pull.</p>
+          <p class="hero__lead">Danglio is a free app for Windows and Mac that hangs a little charm from the top of your screen. Pull it, tap it for a ritual, and let a desk buddy remind you about water and meetings.</p>
           <div class="hero__cta" id="hero-cta">
             <a class="btn" data-os="windows" href="https://apps.microsoft.com/detail/9P16SST2JVCB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.3l7.4-1v7.2H3zm8.3-1.2L21 2.8v8.7h-9.7zM3 12.4h7.4v7.2L3 18.7zm8.3 0H21v8.8l-9.7-1.3z"/></svg>Get it free for Windows</a>
             <a class="btn btn--line" data-os="mac" href="/download/mac"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3-.1 1.7-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.2-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM14 5.2c.7-.8 1.2-2 1-3.2-1 0-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.4z"/></svg>Download for Mac</a>
@@ -294,12 +290,7 @@
             <li>Windows and Mac</li>
           </ul>
         </div>
-      </div>
-      <div class="stage" id="stage" aria-label="A charm hanging from the top of the screen. Pull it and let go, or tap it.">
-        <canvas class="rope-canvas" id="ropeCanvas" aria-hidden="true"></canvas>
-        <div class="glow" id="glow" aria-hidden="true"></div>
-        <img class="charm" id="charm" decoding="async" src="/assets/charm-peacock-hanging.webp" alt="Peacock Feather charm" draggable="false" data-img-width="409" data-figure="574" data-figure-height="717">
-        <p class="hint" id="hint">Pull it and let go</p>
+        <div class="hero__art"><img src="/assets/charm-peacock-hanging.webp" alt="The Peacock Feather charm hanging from a thread" width="409" height="720" fetchpriority="high"></div>
       </div>
     </section>
 
@@ -498,20 +489,16 @@
     </section>
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <div class="foot__brand"><img src="/assets/installngo-logo.png" alt="installngo" width="127" height="30" loading="lazy"><span>© 2026 installngo · Pollachi, Tamil Nadu, India</span></div>
-      <nav aria-label="Footer">
-        <a href="/">installngo</a>
-        <a href="/creator">installngo Creator</a>
-        <a href="/contact">Contact</a>
-        <a href="/terms">Terms</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/refunds">Refunds</a>
-        <a href="/delivery">Delivery</a>
-      </nav>
+  <footer class="ig-foot">
+    <div class="ig-wrap ig-foot__top">
+      <div class="ig-foot__brand"><img src="/assets/installngo-logo.png" alt="installngo" width="128" height="30" loading="lazy"><p>Simple software for creators, small businesses and everyday life. Built in Pollachi, India, for people everywhere.</p></div>
+      <div><h2>Products</h2><ul><li><a href="/creator">installngo Creator</a></li><li><a href="/danglio">Danglio</a></li><li><span class="ig-foot__soon">Academy (coming soon)</span></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="/about">About us</a></li><li><a href="/security">Security and privacy</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="/terms">Terms</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/refunds">Refunds</a></li><li><a href="/delivery">Delivery</a></li></ul></div>
     </div>
+    <div class="ig-wrap"><div class="ig-foot__bottom"><span>© 2026 installngo · Pollachi, Tamil Nadu, India</span><span class="ig-social"><a href="https://www.youtube.com/@installngo" target="_blank" rel="noopener" aria-label="installngo on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3z"/></svg></a><a href="https://www.instagram.com/installngo" target="_blank" rel="noopener" aria-label="installngo on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></span></div></div>
   </footer>
+  <script src="/assets/chrome.js?v=9" defer></script>
 
   <script>
     // The visitor's own system: its download card is marked, and on Android
@@ -550,24 +537,7 @@
       });
     })();
 
-    // The menu button on phones and tablets.
-    (function () {
-      var btn = document.querySelector(".menu-btn");
-      var menu = document.getElementById("menu");
-      var set = function (open) { menu.classList.toggle("is-open", open); btn.setAttribute("aria-expanded", open ? "true" : "false"); };
-      btn.addEventListener("click", function () { set(!menu.classList.contains("is-open")); });
-      menu.addEventListener("click", function () { set(false); });
-      document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") set(false); });
-    })();
 
-    // A thin line under the header once the page scrolls.
-    (function () {
-      var top = document.getElementById("top");
-      var onScroll = function () { top.classList.toggle("is-scrolled", window.scrollY > 8); };
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-    })();
   </script>
-  <script src="/assets/pendulum.js?v=15" defer></script>
 </body>
 </html>

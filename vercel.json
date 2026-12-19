@@ -20,6 +20,11 @@
       "source": "/about",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/creator/demo",
+      "destination": "https://demo.installngo.com/s/sample-studio",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -55,6 +60,14 @@
         {
           "key": "X-Frame-Options",
           "value": "DENY"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), usb=()"
         }
       ]
     },
