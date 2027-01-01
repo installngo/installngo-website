@@ -5,7 +5,7 @@
 ## installngo Creator
 - What: a shop at its own link (shop.installngo.com/<name>) where creators sell digital files (wallpapers, prints, e-books, notes, templates, presets, music, video).
 - Payments: buyers pay the creator directly, to the creator's UPI ID or the creator's own Razorpay account. installngo takes 0% of sales and never holds buyers' money.
-- Plans: Free (₹0, up to 3 products on sale, 300 MB of files, no limit on orders) and Pro (₹299 for a month or ₹2,990 for a year, paid in advance, no automatic renewal: up to 100 products, discount coupons, sales reports, no "Powered by installngo").
+- Plans: Free (₹0, up to 3 products on sale, 300 MB of files, no limit on orders) and Pro (₹299 for a month or ₹2,990 for a year, paid in advance, no automatic renewal: up to 100 products, discount coupons, sales reports, 1 GB of files, up to 3 team members).
 - Buyers: no account needed; up to 20 files per product (up to 50 MB each), 5 downloads per file, Download all as ZIP, A4 receipt, Find my order for lost links.
 - Shop pictures can carry the shop's name as a watermark; each product can state a usage licence (personal, or personal and commercial).
 - Selling: whole packs or single pictures, a basket with several products, a short video per product.
