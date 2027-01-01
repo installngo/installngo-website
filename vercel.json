@@ -17,11 +17,6 @@
       "permanent": true
     },
     {
-      "source": "/about",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/creator/demo",
       "destination": "https://demo.installngo.com/s/sample-studio",
       "permanent": false
